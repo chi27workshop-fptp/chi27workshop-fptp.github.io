@@ -254,7 +254,9 @@ table.dates {
 table.dates th,
 table.dates td {
     text-align: left;
-    padding: 16px 20px;
+    padding: 10px 16px;
+    font-size: 18px;
+    line-height: 1.4;
     border-bottom: 1px solid #dfe6dd;
 }
 
@@ -273,30 +275,99 @@ table.dates td {
     color: var(--sage-dark);
 }
 
+.dates-cols {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px 36px;
+}
+
+.dates-col {
+    flex: 1 1 320px;
+    min-width: 0;
+}
+
+.dates-group {
+    font-family: var(--heading);
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+
 .note {
     font-style: italic;
     color: var(--muted);
 }
 
+/* call for participation */
+#participation .wrap {
+    max-width: 760px;
+}
+
+#participation p,
+#participation li,
+#participation .callout {
+    line-height: 1.55;
+}
+
+#participation h2 {
+    font-size: 24px;
+    margin: 40px 0 12px;
+}
+
+#participation h2:first-of-type {
+    margin-top: 24px;
+}
+
+.submission-options li {
+    margin-bottom: 18px;
+}
+
+.submission-options .btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 0;
+    margin-top: 8px;
+    padding: 6px 16px;
+    border-radius: 999px;
+    border: 1.5px solid var(--terracotta);
+    background: transparent;
+    color: var(--terracotta);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.2;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.submission-options .btn:hover {
+    background: var(--terracotta);
+    border-color: var(--terracotta);
+    color: #fff;
+}
+
 /* organizers */
+#organizers .wrap {
+    max-width: 1080px;
+}
+
 .organizers {
     list-style: none;
     padding: 0;
     margin: 0;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 36px 20px;
     text-align: center;
 }
 
 .organizers li {
     margin: 0;
+    width: 150px;
 }
 
 .avatar {
-    width: 160px;
-    height: 160px;
-    margin: 0 auto 16px;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 14px;
     border-radius: 50%;
     border: 6px solid #fff;
     box-shadow: 0 0 0 2px var(--peach);
@@ -321,12 +392,16 @@ table.dates td {
 .organizers b {
     display: block;
     font-family: var(--heading);
-    font-size: 19px;
+    font-size: 16px;
+    line-height: 1.2;
+    margin-bottom: 2px;
 }
 
 .organizers span {
+    display: block;
     color: var(--muted);
-    font-size: 17px;
+    font-size: 14px;
+    line-height: 1.2;
 }
 
 /* program */
@@ -438,8 +513,9 @@ footer .wrap {
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 8px 20px;
-    padding-top: 34px;
-    padding-bottom: 34px;
+    max-width: none;
+    margin: 0;
+    padding: 34px 30px;
     font-size: 17px;
 }
 
@@ -458,6 +534,10 @@ footer .wrap {
 
     .hero.short {
         padding-bottom: 160px;
+    }
+
+    .organizers {
+        grid-template-columns: repeat(4, 1fr);
     }
 }
 
