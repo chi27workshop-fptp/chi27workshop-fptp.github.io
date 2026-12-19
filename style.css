@@ -346,7 +346,6 @@ table.dates td {
     margin-bottom: 18px;
 }
 
-.submission-options .btn,
 .btn.pill {
     display: inline-flex;
     align-items: center;
@@ -363,7 +362,6 @@ table.dates td {
     transition: background 0.15s ease, color 0.15s ease;
 }
 
-.submission-options .btn:hover,
 .btn.pill:hover {
     background: var(--terracotta);
     border-color: var(--terracotta);
